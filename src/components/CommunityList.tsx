@@ -1,0 +1,1 @@
+export default function CommunityList(){return <div>Community List Component</div>}

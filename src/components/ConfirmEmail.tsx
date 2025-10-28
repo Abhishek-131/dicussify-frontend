@@ -1,0 +1,1 @@
+export default function ConfirmEmail(){return <div>Confirm Email Component</div>}
